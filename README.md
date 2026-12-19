@@ -1,6 +1,6 @@
 # Dynamic-Journey-Planner
 A C++ based Dynamic Journey Planner using BFS, DFS, Dijkstra’s, Bellman-Ford, and Greedy Fractional Knapsack algorithms for route planning and shopping optimization.
-# Dynamic Journey Planner 🚗
+# Dynamic Journey Planner 
 
 ## 📌 Project Overview
 Dynamic Journey Planner is a C++ based application designed to help travelers find efficient routes between cities based on different travel conditions. It uses graph algorithms to determine suitable paths and includes a shopping optimization feature using the Greedy Fractional Knapsack algorithm.
@@ -13,13 +13,13 @@ Dynamic Journey Planner is a C++ based application designed to help travelers fi
 - **Shopping Optimization:** Uses the Fractional Knapsack approach to maximize total shopping value within a specified weight limit.
 - **Interactive Console Interface:** Takes user input for cities, paths, costs, and shopping preferences.
 
-## 🛠️ Technologies Used
+## Technologies Used
 - C++
 - Standard Template Library (STL)
 - Graph Algorithms
 - Greedy Algorithm
 
-## 🧠 Algorithms Implemented
+## Algorithms Implemented
 
 | Algorithm | Purpose |
 |---|---|
@@ -56,7 +56,7 @@ For Windows:
 journey_planner.exe
 ```
 
-## 🎮 How It Works
+##  How It Works
 1. Select a journey planning scenario.
 2. Enter the number of cities and paths.
 3. Provide the city connections and travel costs where required.
@@ -65,7 +65,7 @@ journey_planner.exe
 6. Enter your shopping bag's weight limit.
 7. Get the maximum shopping value within the weight limit.
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 - Understanding graph representation using adjacency lists.
 - Implementing fundamental graph traversal and shortest-path algorithms.
 - Applying greedy optimization techniques.
@@ -73,4 +73,3 @@ journey_planner.exe
 
 Course: Computer Algorithm Sessional
 
-⭐ If you find this project interesting, feel free to explore the repository!
